@@ -99,5 +99,12 @@ export function namesByCategory(menu) {
     }
     acc[item.category].push(item.name);
     return acc;
+    
   }, {});
+}
+export function itemsWithTag(menu, tag) {
+  return menu
+
+    .filter(item => item.tags.includes(tag))
+    .map(item => item.name);
 }
