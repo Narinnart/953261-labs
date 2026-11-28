@@ -18,7 +18,7 @@ const server = http.createServer((req, res) => {
 
   if (req.method === "GET" && req.url === "/") {
     res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
-    res.end("<h1>Hello, 953261!</h1><p>My name is Narin (student ID 12345678)</p>");
+    res.end("<h1>Hello, 953261!</h1><p>My name is Narin (student ID 692115025 )</p>");
     return;
   }
 
@@ -26,7 +26,7 @@ const server = http.createServer((req, res) => {
     res.writeHead(200, { "Content-Type": "application/json" });
     res.end(JSON.stringify({
       "name": "Narin",
-      "studentId": "12345678",
+      "studentId": "692115025",
       "favouriteLanguage": "JavaScript"
     }));
     return;
