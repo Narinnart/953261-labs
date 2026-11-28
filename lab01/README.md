@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Narinnart Manapanya |
+| **Nickname** |Itim |
+| **Student ID** | 692115025 |
 | **Section** | 701 |
 
 ## How to run
@@ -18,8 +18,8 @@ Then open <http://localhost:3000> and <http://localhost:3000/api/me>.
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what happens between typing a URL and seeing the page?_
+The browser sends an HTTP request to my server. My app.js checks the URL and replies with a status code (200 or 404) and content. The browser then shows it as a web page.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what (e.g., "ChatGPT to explain a Git error message"). If no, write "No AI tools used."_
+I used Claude to guide me step by step through the lab (installing Node.js, Git commands, creating the GitHub repository) and to help fix errors, such as a repository naming mistake and a failed git push.
