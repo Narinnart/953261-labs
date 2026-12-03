@@ -27,4 +27,4 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 the first waits for the server's answer (a Response), the second reads the body and parses the JSON. While waiting, the page shows "Loading menu…". If it fails, it shows a red message like "Sorry, the menu could not be loaded (HTTP 500)".
 
 ## AI-use statement
-I used Claude to explain the lecture slides and error messages, and to check my code. I wrote Tasks 1–4, 6 and 7 myself. Claude suggested code for the warm-up bugs.
+I used Claude to explain the lecture slides and error messages, and to check my code. I wrote Tasks 1–4, 6 and 7 myself. Claude suggested code for the warm-up bugs.`menuCard`, `getWeather` and `main.js`; I read each line and can explain it.
