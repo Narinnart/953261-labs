@@ -29,7 +29,7 @@ async function start() {
 
     const data = await getPageData();
     shopName.textContent = data.shop.name;
-    shopInfo.textContent = `open 08:00 - 18:00 ·${data.shop.message}`;
+    shopInfo.textContent = `Nimman, Chiang Mai open 08:00 - 18:00 ·${data.shop.message}`;
     menu = data.menu;
     showMenu("all");
     status.textContent = "";

@@ -21,13 +21,10 @@ npm run broken   # the API returns 500 → you should see your error message
 ## Screenshot
 
 _Add a screenshot of your page with the weather line: save it as `screenshot.png` in lab03 and it shows here._
-
 ![My Kad Café page](screenshot.png)
 
 ## What I learned today
-
-_Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
+the first waits for the server's answer (a Response), the second reads the body and parses the JSON. While waiting, the page shows "Loading menu…". If it fails, it shows a red message like "Sorry, the menu could not be loaded (HTTP 500)".
 
 ## AI-use statement
-
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I used Claude to explain the lecture slides and error messages, and to check my code. I wrote Tasks 1–4, 6 and 7 myself. Claude suggested code for the warm-up bugs.
