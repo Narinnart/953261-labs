@@ -91,7 +91,14 @@ app.get("/api/orders", (req, res) => {
 });
 // Task 8 (Part D, solo) — DELETE /api/orders/1 → 204, no body · unknown id → 404 { error: "..." }
 // TODO Task 8
-
+app.delete("/api/orders/:id", (req, res) => { // เป็นให้รับค่า id ของ order ที่ต้องการลบ
+  const orderIndex = orders.findIndex(o => o.id === parseInt(req.params.id)); // หา index ของ order ที่มี id ตรงกับ params.id
+  if (orderIndex === -1) {
+    return res.status(404).json({ error: `No order with id ${req.params.id}` });// ถ้าไม่พบ order ที่มี id ตรงกับ params.id ให้ส่งค่า error เป็น 404
+  }
+  orders.splice(orderIndex, 1);// ลบ order ที่พบใน array orders
+  res.status(204).send();// ส่งค่า status 204 No Content กลับไป
+});
 // Task 7 — any other /api address → 404 { error: "No route GET /api/pizza" }.  Keep it LAST.
 //   Hint: app.use("/api", (req, res) => { … })   req.method   req.originalUrl
 // TODO Task 7
