@@ -61,7 +61,28 @@ app.get("/api/menu/:id", (req, res) => {
 //   OK → save it in orders and answer 201 with { id: 1, itemId: "D01", name: "Thai Iced Tea", qty: 2, total: 90 }
 //   Start with:  const { itemId, qty } = req.body ?? {};
 // TODO Task 5b
+app.post('/api/orders', (req, res) => {
+  const { itemId, qty } = req.body;
+  const item = menu.find(m => m.id === itemId);
 
+  if (!item) {
+    return res.status(400).json({ error: `No menu item with id ${itemId}` });
+  }
+  if (!Number.isInteger(qty) || qty < 1) {
+    return res.status(400).json({ error: 'qty must be a whole number of 1 or more' });
+  }
+
+  const order = {
+    id: nextId,
+    itemId: item.id,
+    name: item.name,
+    qty,
+    total: item.price * qty
+  };
+  nextId = nextId + 1;
+  orders.push(order);
+  res.status(201).json(order);
+});
 
 // Task 6 — GET /api/orders → all orders (an empty array at the start)
 // TODO Task 6
