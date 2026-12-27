@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Narinnart Manapanya |
+| **Nickname** | Itim |
+| **Student ID** | _692115025_ |
 | **Section** | 701 |
 
 ## How to run
@@ -21,7 +21,11 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Address | Template | Data it gets |
 |---|---|---|
 | `/` | `home.ejs` | `title`, `shop` |
-| _add one row for each of your routes_ | | |
+| `/menu` | `menu.ejs` | `title`, `items` |
+| `/menu/:id` | `item.ejs` | `title`, `item` |
+| `/about` | `about.ejs` | `title`, `shop` |
+| any other address or unknown id | `404.ejs` | `title` |
+
 
 ## Screenshot
 
@@ -33,6 +37,13 @@ _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and 
 
 _Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
 
+EJS builds the HTML on the server with res.render().
+<% %> runs code, <%= %> shows a value safely, and <%- %> is for include.
+Partials let us write the header and footer once and use them on every page.
+A missing item returns a 404 page.
+
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+
+I used Claude to explain EJS and error messages. It gave me code and terminal commands for Tasks 1–5. For Task 6 it gave me hints and checked my work.
